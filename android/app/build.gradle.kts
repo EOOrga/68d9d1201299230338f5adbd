@@ -23,7 +23,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.chauvemichel151.operations"
+        applicationId = "com.chauvemichel135.operations"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
