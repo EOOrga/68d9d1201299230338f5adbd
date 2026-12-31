@@ -485,7 +485,7 @@ class OperationsRepository {
     complianceReports = [
       const ComplianceRecord(
         id: 'compliance-001',
-        title: 'Weekly safety register',
+        title: 'HAUVE ICHEL',
         owner: 'Operations',
         dueDate: 'May 12',
         status: 'Filed',
